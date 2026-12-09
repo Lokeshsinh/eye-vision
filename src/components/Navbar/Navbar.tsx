@@ -1,21 +1,20 @@
-import React from 'react'
-import { useEffect, useState } from "react";
+
 import { ArrowUpRight } from "lucide-react";
 import { motion } from 'motion/react'
 import logo from '../../assets/logo.png'
 
 function Navbar() {
-    const [scrolled, setScrolled] = useState(false);
+    // const [scrolled, setScrolled] = useState(false);
 
-    useEffect(() => {
-        const handleScroll = () => {
-            setScrolled(window.scrollY > 50);
-        };
+    // useEffect(() => {
+    //     const handleScroll = () => {
+    //         setScrolled(window.scrollY > 50);
+    //     };
 
-        window.addEventListener("scroll", handleScroll);
+    //     window.addEventListener("scroll", handleScroll);
 
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
+    //     return () => window.removeEventListener("scroll", handleScroll);
+    // }, []);
 
     const routes = [
         "Platform",

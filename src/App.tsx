@@ -1,7 +1,5 @@
-import { useState } from 'react'
+
 import './App.css'
-import Banner from './components/Home/Banner/Banner'
-import Hello from './components/about/Hello'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Home from './components/Home/Home'
 import Navbar from './components/Navbar/Navbar'
