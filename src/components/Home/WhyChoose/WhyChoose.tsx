@@ -7,8 +7,6 @@ import {
     Building2,
     Factory,
     Store,
-    ArrowUpRight,
-    HeartPulse,
 } from "lucide-react";
 import camera from '../../../assets/whychoose/camera.png'
 import whyChoose from '../../../assets/whychoose/whoChoose.jpg'
