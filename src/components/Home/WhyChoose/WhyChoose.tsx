@@ -20,45 +20,6 @@ type Industry = {
     description: string;
     icon: React.ElementType;
 };
-const industries = [
-    {
-        title: "Healthcare",
-        number: "01",
-        icon: HeartPulse,
-        image: "/images/healthcare.jpg",
-        description:
-            "Staff attendance, visitor movement investigation, unknown-person detection and watchlist monitoring across hospital premises.",
-    },
-    {
-        title: "Education",
-        number: "02",
-        icon: GraduationCap,
-        description:
-            "Staff attendance, campus movement tracking, unknown visitor detection and security alerts.",
-    },
-    {
-        title: "Corporate Offices",
-        number: "03",
-        icon: Building2,
-        description:
-            "Attendance, employee and visitor identification, historical investigation and premises security.",
-    },
-    {
-        title: "Commercial Sites",
-        number: "04",
-        icon: Store,
-        description:
-            "Staff attendance, visitor movement analysis, historical CCTV search and incident investigation.",
-    },
-    {
-        title: "Industrial Facilities",
-        number: "05",
-        icon: Factory,
-        image: "/images/industrial.jpg",
-        description:
-            "Workforce attendance, movement tracking across facilities and automated alerts for unknown individuals.",
-    },
-];
 
 const industriess: Industry[] = [
     {
@@ -317,77 +278,7 @@ function Camera3D() {
     );
 }
 
-function SideCard({
-    item,
-}: {
-    item: (typeof industries)[number];
-}) {
-    const Icon = item.icon;
 
-    return (
-        <article
-            className="group relative min-w-0 overflow-hidden rounded-xl bg-cover bg-center text-white transition-all duration-500 hover:-translate-y-1"
-            style={{ backgroundImage: `url(${item.image})` }}
-        >
-            <div className="absolute inset-0 bg-gradient-to-b from-slate-950/10 via-slate-950/20 to-slate-950/95 transition-opacity duration-500 group-hover:opacity-90" />
-
-            <div className="absolute left-4 right-4 top-4 flex items-center justify-between">
-                <span className="text-[9px] tracking-widest">
-                    {item.number} / 05
-                </span>
-                <Icon size={19} />
-            </div>
-
-            <div className="absolute bottom-4 left-4 right-4">
-                <span className="text-[8px] tracking-[3px] text-blue-200">
-                    EYEVISION INTELLIGENCE
-                </span>
-
-                <h2 className="mt-2 text-xl font-bold">
-                    {item.title}
-                </h2>
-
-                <p className="mt-2 text-[10px] leading-relaxed text-white/80">
-                    {item.description}
-                </p>
-
-                <ArrowUpRight className="mt-3 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" size={20} />
-            </div>
-        </article>
-    );
-}
-
-function InfoCard({
-    item,
-}: {
-    item: (typeof industries)[number];
-}) {
-    const Icon = item.icon;
-
-    return (
-        <article className="group flex min-w-0 flex-col rounded-xl bg-white p-3 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div className="flex items-center justify-between text-slate-400">
-                <span className="text-[8px] tracking-wider">
-                    {item.number} / 05
-                </span>
-                <Icon size={19} className="text-[#315f92]" />
-            </div>
-
-            <h3 className="mt-4 text-sm font-bold leading-snug text-slate-800">
-                {item.title}
-            </h3>
-
-            <p className="mt-2 text-[9px] leading-relaxed text-slate-500">
-                {item.description}
-            </p>
-
-            <div className="mt-auto flex items-center justify-between pt-3 text-[9px] text-blue-800">
-                Discover more
-                <ArrowUpRight size={15} />
-            </div>
-        </article>
-    );
-}
 
 export default function WhyChoose() {
     return (
