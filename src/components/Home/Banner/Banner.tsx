@@ -1,15 +1,11 @@
 "use client";
-import { useRef, useMemo, useState, useEffect } from "react";
-import { Canvas, useFrame, useLoader } from "@react-three/fiber";
-import { TextureLoader, SRGBColorSpace } from "three";
-import * as THREE from "three";
+import {useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import robo from '../../../assets/robo.png'
 import {
     UserCheck,
     Search,
     ScanEye,
-    ScanFace,
     ChevronRight,
     ChevronLeft
 
