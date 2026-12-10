@@ -76,7 +76,7 @@ export default function ProductionPhases() {
                     <motion.h2
                         initial={{ x: -30, opacity: 0 }}
                         animate={{ x: 0, opacity: 1 }}
-                        transition={{ duration: 1.2 }} className="max-w-[500px] text-5xl font-medium leading-[1.08] tracking-[-2.5px] text-[#3B454E] md:text-5xl font-['Orbitron']">
+                        transition={{ duration: 1.2 }} className="max-w-[500px] text-5xl font-medium leading-[1.08] tracking-[-2.5px] text-[#3B454E] md:text-6xl  font-['Orbitron']">
                         From Idea
                         <br />
                         to Production
