@@ -1,6 +1,3 @@
-
-"use client";
-
 import { motion, useReducedMotion } from "motion/react";
 import vision from '../../assets/phase/vision.png'
 export default function PhaseBanner() {
