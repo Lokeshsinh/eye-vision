@@ -284,7 +284,7 @@ export default function WhyChoose() {
             <section className="relative isolate h-[270px] overflow-hidden rounded-xl min-[1100px]:h-[330px]">
                 <div className="absolute left-1/2 top-1/2 z-0 w-full -translate-x-1/2 -translate-y-1/2 text-center">
                     <h1 className="whitespace-nowrap text-[clamp(50px,17vw,120px)] font-['Orbitron'] font-medium leading-none tracking-[-8px] text-[#3B454E]">
-                        WHY EYEVISION
+                        WHERE EYEVISION FIT
                     </h1>
                 </div>
 
@@ -295,7 +295,7 @@ export default function WhyChoose() {
 
             <div className="flex flex-col justify-center items-center mt-[40px] px-4 pb-10">
                 <div className="w-full max-w-[1400px] flex flex-col gap-5">
-                    <div className="relative w-full max-w-[1400px] h-[520px] overflow-hidden border border-gray-300 rounded-2xl">
+                    <div className="relative w-full max-w-[1400px] h-[520px] overflow-hidden border border-gray-300 rounded-2xl shadow-gray-300">
                         <div className="absolute left-10 top-5 z-20">
                             <h2 className="text-[2rem] font-semibold tracking-tight text-[#24282D]">
                                 Healthcare
@@ -328,7 +328,7 @@ export default function WhyChoose() {
 
                             {/* Education */}
 
-                            <div className="group relative flex h-[240px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-7 text-white md:col-span-4 md:row-span-2 md:min-h-[410px] md:p-9
+                            <div className="group relative flex h-[250px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-7 text-white md:col-span-4 md:row-span-2 md:min-h-[420px] md:p-9
                             ">
                                 <img
                                     src={whyChoose}
@@ -338,7 +338,7 @@ export default function WhyChoose() {
                                 <div className="absolute inset-0 bg-black/70" />
                                 <div className="relative z-10">
                                     <p className="text-[10px] uppercase tracking-[0.2em] text-white/80">
-                                        01 /Industrial facilities
+                                        01 / Education
                                     </p>
                                     <h3 className="mt-8 max-w-[280px] text-4xl font-light leading-tight tracking-tight md:text-5xl font-['Orbitron']">
                                         {industriess[0].title}
@@ -353,7 +353,7 @@ export default function WhyChoose() {
 
 
                             {/* Corporate */}
-                            <div className="flex h-[240px] flex-col justify-between rounded-xl p-7 md:col-span-3 md:row-span-2 md:min-h-[410px] md:p-8
+                            <div className="flex h-[240px] flex-col justify-between rounded-xl p-7 md:col-span-3 md:row-span-2 md:min-h-[420px] md:p-8
                             border border-gray-300">
                                 <div>
                                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
@@ -371,7 +371,7 @@ export default function WhyChoose() {
                             </div>
 
                             {/* Industrial */}
-                            <div className="flex min-h-[220px] flex-col justify-between rounded-xl p-7 md:col-span-5 md:min-h-[190px] md:p-8
+                            <div className="flex min-h-[220px] flex-col justify-between rounded-xl p-7 md:col-span-5 md:min-h-[200px] md:p-8
                              border border-gray-300">
                                 <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
                                     03 / Industrial
@@ -390,7 +390,7 @@ export default function WhyChoose() {
 
                             {/* Commercial */}
 
-                            <div className="group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-xl p-7 text-white md:col-span-5 md:min-h-[190px] md:p-8
+                            <div className="group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-xl p-7 text-white md:col-span-5 md:min-h-[200px] md:p-8
                             ">
 
                                 {/* Background Image */}

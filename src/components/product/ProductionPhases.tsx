@@ -45,28 +45,30 @@ const phases = [
 ];
 
 export default function ProductionPhases() {
+
     const scrollRef = useRef<HTMLDivElement>(null);
 
     const handleScroll = (direction: "left" | "right") => {
         if (!scrollRef.current) return;
 
         const card = scrollRef.current.querySelector("article");
-
-        const cardWidth = card?.getBoundingClientRect().width ?? 350;
+        const cardWidth = card?.getBoundingClientRect().width ?? 500;
         const gap = 20;
 
         scrollRef.current.scrollBy({
-            left: direction === "right"
-                ? cardWidth + gap
-                : -(cardWidth + gap),
+            left:
+                direction === "right"
+                    ? cardWidth + gap
+                    : -(cardWidth + gap),
             behavior: "smooth",
         });
     };
 
+
     return (
         <section className="w-full overflow-hidden py-20 lg:py-28">
 
-            <div className="mx-auto grid w-full grid-cols-1 gap-12 px-6 lg:grid-cols-[0.75fr_2fr] lg:gap-12 lg:px-12 xl:px-16">
+            <div className="mx-auto grid w-full grid-cols-1 gap-12 px-6 lg:grid-cols-[0.75fr_2fr] lg:gap-12 lg:px-20 xl:px-20">
 
                 {/* LEFT CONTENT */}
 
@@ -119,9 +121,13 @@ export default function ProductionPhases() {
 
                             return (
                                 <motion.article
-                                    initial={{ x: 100, opacity: 0 }}
-                                    animate={{ x: 0, opacity: 1 }}
-                                    transition={{ duration: 1 }}
+                                    initial={{ opacity: 0, y: 40, scale: 0.96 }}
+                                    whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                                    viewport={{ once: true, amount: 0.2 }}
+                                    transition={{
+                                        duration: 0.7,
+                                        ease: [0.22, 1, 0.36, 1],
+                                    }}
                                     key={phase.id}
                                     className="group relative flex w-[400px] min-w-[500px] min-h-[460px] snap-start flex-col overflow-hidden rounded-[28px] border border-gray-100 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(59,69,78,0.12)]"
                                 >
