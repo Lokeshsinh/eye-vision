@@ -151,11 +151,6 @@ export default function PhaseComparison() {
                     transition={{ duration: 0.8 }}
                     className="mx-auto mb-16 w-full text-center"
                 >
-                    <span className="inline-flex items-center gap-2 rounded-full border border-[#3B454E]/20 bg-[#3B454E]/[0.05] px-5 py-2 font-['Orbitron'] text-[10px] tracking-[0.25em] text-[#3B454E] sm:text-xs">
-                        <span className="h-2 w-2 rounded-full bg-[#3B454E]" />
-                        COMPARE
-                    </span>
-
                     <h2 className="mt-7 font-['Orbitron'] text-3xl font-bold leading-tight text-[#3B454E] sm:text-4xl lg:text-6xl">
                         Three phases,
                         <span className="block text-[#3B454E]">
