@@ -5,6 +5,8 @@ import ProductionPhases from '../product/ProductionPhases';
 import ProductAdvantages from '../product/ProductAdvantages';
 import Technology from '../about/Technology';
 import Founded from '../Founded/Founded';
+import EyeCapture from '../about/EyeCapture';
+import PhaseComparison from '../Comparison/PhaseComparison';
 
 
 function Home() {
@@ -16,6 +18,9 @@ function Home() {
             <WhyChoose />
             <Founded />
             <ProductAdvantages />
+            <EyeCapture />
+            <PhaseComparison />
+
         </>
     );
 }
