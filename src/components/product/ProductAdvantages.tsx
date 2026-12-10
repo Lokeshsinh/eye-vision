@@ -4,7 +4,7 @@ import {
 } from "lucide-react";
 import { useRef } from "react";
 import EyeVisionCamera from "./EyeVisionCamera";
-
+import { motion } from "motion/react";
 const advantages = [
     {
         title: "Computer vision-based automation",
@@ -54,7 +54,12 @@ export default function ProductAdvantages() {
             <div className="mx-auto max-w-[1600px] px-5 py-15 sm:px-10 lg:px-20 lg:py-28">
 
                 {/* Heading Section */}
-                <div className="mb-14 grid grid-cols-1 items-end gap-8 md:grid-cols-2 lg:mb-16">
+                <motion.div
+                    initial={{ opacity: 0, y: 60 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.2 }}
+                    transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                    className="mb-14 grid grid-cols-1 items-end gap-8 md:grid-cols-2 lg:mb-16">
 
                     <div>
                         <span className="mb-5 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3B454E]">
@@ -76,12 +81,30 @@ export default function ProductAdvantages() {
                         </p>
                     </div>
 
-                </div>
+                </motion.div>
 
                 {/* Advantages List */}
                 <div className="flex flex-col gap-3 px-4 relative overflow-hidden">
                     {advantages.map((item, index) => (
-                        <div
+                        <motion.div initial={{
+                            opacity: 0,
+                            y: 70,
+                            scale: 0.97,
+                        }}
+                            whileInView={{
+                                opacity: 1,
+                                y: 0,
+                                scale: 1,
+                            }}
+                            viewport={{
+                                once: true,
+                                amount: 0.2,
+                            }}
+                            transition={{
+                                duration: 0.75,
+                                delay: index * 0.15,
+                                ease: [0.22, 1, 0.36, 1],
+                            }}
                             key={item.title}
                             className="group relative grid grid-cols-[65px_1fr_30px] items-start gap-4 border-b border-[#E8E9EA] border border-gray[20] rounded-[20px] via-[#FAFAFA] to-white px-5 py-7 transition-all duration-500 hover:bg-[#F1F2F2] hover:shadow-[0_8px_30px_rgba(0,0,0,0.045)] sm:grid-cols-[100px_1fr_40px] sm:px-8 sm:py-9 lg:px-10 lg:py-10"
                         >
@@ -117,7 +140,7 @@ export default function ProductAdvantages() {
                                 </div>
                             </div>
 
-                        </div>
+                        </motion.div>
                     ))}
 
                 </div>
