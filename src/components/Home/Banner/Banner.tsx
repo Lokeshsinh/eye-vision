@@ -1,5 +1,5 @@
 "use client";
-import {useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import robo from '../../../assets/robo.png'
 import {
@@ -74,9 +74,10 @@ export default function Banner() {
 
                     {/* Text */}
                     <motion.div className="max-w-[560px] pb-30"
-                        initial={{ x: -30, opacity: 0 }}
-                        animate={{ x: 0, opacity: 1 }}
-                        transition={{ duration: 1 }}>
+                        initial={{ x: -80, opacity: 0 }}
+                        whileInView={{ x: 0, opacity: 1 }}
+                        viewport={{ once: false, amount: 0.3 }}
+                        transition={{ duration: 1, ease: "easeOut" }}>
                         <p className="mb-5 text-[10px] uppercase tracking-[0.3em] text-white/65">
                             Beyond traditional surveillance.
                         </p>
@@ -93,8 +94,9 @@ export default function Banner() {
                     {/* Robot */}
                     <motion.div className="w-[370px] h-[610px] mr-19"
                         initial={{ y: 150, opacity: 0 }}
-                        animate={{ y: 0, opacity: 1 }}
-                        transition={{ duration: 1.4 }}
+                        whileInView={{ y: 0, opacity: 1 }}
+                        viewport={{ once: false, amount: 0.3 }}
+                        transition={{ duration: 0.1 }}
                         style={{
                             translateY: robotY,
                             opacity: robotOpacity,

@@ -1,6 +1,5 @@
 import React from "react";
-import { motion } from "motion/react";
-
+import { motion} from "motion/react";
 type Phase = {
     number: string;
     name: string;
@@ -269,15 +268,19 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 // ------------------------------------
 
 function ProductVisual({ phase }: { phase: number }) {
+
     return (
         <motion.div
             initial={{ opacity: 0, scale: 0.94, y: 35 }}
             whileInView={{ opacity: 1, scale: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.9, ease: "easeOut" }}
-            className="relative flex min-h-[390px] w-full items-center justify-center overflow-hidden bg-[#F1F2F2] p-5 sm:min-h-[480px] sm:p-10"
+            className="relative flex min-h-[390px] w-full items-center justify-center overflow-hidden p-5 sm:min-h-[480px] sm:p-10"
+
         >
+          
             {/* Background decoration */}
+
             <div className="pointer-events-none absolute right-0 top-0 h-56 w-56 rounded-full bg-white/70 blur-3xl" />
 
             {phase === 1 && (

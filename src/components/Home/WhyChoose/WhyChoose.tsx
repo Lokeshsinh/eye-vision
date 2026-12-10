@@ -11,6 +11,7 @@ import {
 import camera from '../../../assets/whychoose/camera.png'
 import whyChoose from '../../../assets/whychoose/whoChoose.jpg'
 import whyChoose1 from '../../../assets/whychoose/whyChoose1.jpg'
+import { motion } from 'motion/react'
 
 type Industry = {
     id: number;
@@ -281,21 +282,36 @@ function Camera3D() {
 export default function WhyChoose() {
     return (
         <main className="mx-auto w-full max-w-[1600px] overflow-hidden p-2">
-            <section className="relative isolate h-[270px] overflow-hidden rounded-xl min-[1100px]:h-[330px]">
-                <div className="absolute left-1/2 top-1/2 z-0 w-full -translate-x-1/2 -translate-y-1/2 text-center">
+            <motion.section
+                initial={{ opacity: 0, y: 60 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.3 }}
+                transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
+                className="relative isolate h-[270px] overflow-hidden rounded-xl min-[1100px]:h-[330px]">
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: false }}
+                    transition={{ duration: 1.2 }}
+                    className="absolute left-1/2 top-1/2 z-0 w-full -translate-x-1/2 -translate-y-1/2 text-center">
                     <h1 className="whitespace-nowrap text-[clamp(50px,17vw,120px)] font-['Orbitron'] font-medium leading-none tracking-[-8px] text-[#3B454E]">
                         WHERE EYEVISION FIT
                     </h1>
-                </div>
+                </motion.div>
 
                 <Camera3D />
-            </section>
+            </motion.section>
 
             {/* ASYMMETRIC CARD LAYOUT */}
 
             <div className="flex flex-col justify-center items-center mt-[40px] px-4 pb-10">
                 <div className="w-full max-w-[1400px] flex flex-col gap-5">
-                    <div className="relative w-full max-w-[1400px] h-[520px] overflow-hidden border border-gray-300 rounded-2xl shadow-gray-300">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100, scale: 0.95 }}
+                        whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                        viewport={{ once: false, amount: 0.2 }}
+                        transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
+                        className="relative w-full max-w-[1400px] h-[520px] overflow-hidden border border-gray-300 rounded-2xl shadow-gray-300">
                         <div className="absolute left-10 top-5 z-20">
                             <h2 className="text-[2rem] font-semibold tracking-tight text-[#24282D]">
                                 Healthcare
@@ -321,14 +337,18 @@ export default function WhyChoose() {
                                 Staff attendance, visitor movement investigation, unknown-person detection and watchlist monitoring across hospital premises.
                             </p>
                         </div>
-                    </div>
+                    </motion.div>
 
                     <section className="w-full py-[5px]">
                         <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
 
                             {/* Education */}
 
-                            <div className="group relative flex h-[250px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-7 text-white md:col-span-4 md:row-span-2 md:min-h-[420px] md:p-9
+                            <motion.div
+                                initial={{ opacity: 0, x: -100 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                viewport={{ once: false, amount: 0.2 }}
+                                transition={{ duration: 0.9 }} className="group relative flex h-[250px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-7 text-white md:col-span-4 md:row-span-2 md:min-h-[420px] md:p-9
                             ">
                                 <img
                                     src={whyChoose}
@@ -349,11 +369,15 @@ export default function WhyChoose() {
                                     {industriess[0].description}
                                 </p>
 
-                            </div>
+                            </motion.div>
 
 
                             {/* Corporate */}
-                            <div className="flex h-[240px] flex-col justify-between rounded-xl p-7 md:col-span-3 md:row-span-2 md:min-h-[420px] md:p-8
+                            <motion.div
+                                initial={{ opacity: 0, y: 100 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: false, amount: 0.2 }}
+                                transition={{ duration: 1, delay: 0.15 }} className="flex h-[240px] flex-col justify-between rounded-xl p-7 md:col-span-3 md:row-span-2 md:min-h-[420px] md:p-8
                             border border-gray-300">
                                 <div>
                                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
@@ -368,10 +392,14 @@ export default function WhyChoose() {
                                 <p className="max-w-[300px] text-[1rem] leading-7 text-[#697782]">
                                     {industriess[1].description}
                                 </p>
-                            </div>
+                            </motion.div>
 
                             {/* Industrial */}
-                            <div className="flex min-h-[220px] flex-col justify-between rounded-xl p-7 md:col-span-5 md:min-h-[200px] md:p-8
+                            <motion.div
+                                initial={{ opacity: 0, x: 100 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                viewport={{ once: false, amount: 0.2 }}
+                                transition={{ duration: 1, delay: 0.2 }} className="flex min-h-[220px] flex-col justify-between rounded-xl p-7 md:col-span-5 md:min-h-[200px] md:p-8
                              border border-gray-300">
                                 <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
                                     03 / Industrial
@@ -386,16 +414,24 @@ export default function WhyChoose() {
                                         {industriess[2].description}
                                     </p>
                                 </div>
-                            </div>
+                            </motion.div>
 
                             {/* Commercial */}
 
-                            <div className="group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-xl p-7 text-white md:col-span-5 md:min-h-[200px] md:p-8
+                            <motion.div
+                                initial={{ opacity: 0, scale: 0.8 }}
+                                whileInView={{ opacity: 1, scale: 1 }}
+                                viewport={{ once: false, amount: 0.2 }}
+                                transition={{ duration: 1, delay: 0.25 }} className="group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-xl p-7 text-white md:col-span-5 md:min-h-[200px] md:p-8
                             ">
 
                                 {/* Background Image */}
-                                <img
+                                <motion.img
                                     src={whyChoose1}
+                                    initial={{ scale: 1.2 }}
+                                    whileInView={{ scale: 1 }}
+                                    viewport={{ once: false }}
+                                    transition={{ duration: 1.5 }}
                                     alt="Commercial Sites"
                                     className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                                 />
@@ -412,7 +448,7 @@ export default function WhyChoose() {
                                         {industriess[3].description}
                                     </p>
                                 </div>
-                            </div>
+                            </motion.div>
 
 
                         </div>
