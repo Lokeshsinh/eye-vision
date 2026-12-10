@@ -1,4 +1,3 @@
-import React from 'react'
 import PhaseBanner from './PhaseBanner';
 import PhaseContent from './PhaseContent';
 

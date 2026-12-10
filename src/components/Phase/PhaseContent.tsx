@@ -1,4 +1,3 @@
-import React from "react";
 import { motion} from "motion/react";
 type Phase = {
     number: string;

@@ -1,7 +1,6 @@
 
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
-// import { motion, useMotionValue, useSpring } from "motion/react";
 import {
     GraduationCap,
     Building2,

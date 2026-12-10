@@ -1,7 +1,8 @@
 
 import { motion } from "motion/react";
 import type { ElementType } from "react";
-
+import { useRef } from "react";
+import EyeVisionCamera from '../product/EyeVisionCamera'
 import {
     Check,
     Minus,
@@ -133,13 +134,13 @@ function Status({ value }: { value: string }) {
     );
 }
 
-// ----------------------------------
-// MAIN COMPONENT
-// ----------------------------------
 
 export default function PhaseComparison() {
+    const sectionRef = useRef<HTMLElement>(null);
+
     return (
-        <section className="relative w-full overflow-hidden bg-white px-4 py-20 sm:px-8 sm:py-28 lg:px-25">
+        <section  ref={sectionRef} className="relative w-full overflow-hidden bg-white px-4 py-20 sm:px-8 sm:py-28 lg:px-25">
+            <EyeVisionCamera sectionRef={sectionRef} />
             <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#3B454E]/[0.07] blur-[100px]" />
             <div className="pointer-events-none absolute -right-32 bottom-10 h-80 w-80 rounded-full bg-[#3B454E]/[0.06] blur-[100px]" />
             <div className="relative z-10 mx-auto max-w-[1450px]">
