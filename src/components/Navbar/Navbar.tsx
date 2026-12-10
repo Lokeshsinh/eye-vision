@@ -2,6 +2,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { motion } from 'motion/react'
 import logo from '../../assets/logo.png'
+import { useNavigate } from "react-router-dom";
 
 function Navbar() {
     // const [scrolled, setScrolled] = useState(false);
@@ -17,12 +18,13 @@ function Navbar() {
     // }, []);
 
     const routes = [
-        "Platform",
-        "Phases",
-        "Compare",
-        "Industries",
-        "Responsible use",
+        { name: "Platform", path: "" },
+        { name: "Phases", path: "/phase" },
+        { name: "Compare", path: "" },
+        { name: "Industries", path: "" },
+        { name: "Responsible use", path: "" },
     ];
+    const navigate = useNavigate()
     return (
         <>
 
@@ -44,9 +46,10 @@ function Navbar() {
 
                     {/* Routes */}
                     <div className="hidden lg:flex items-center gap-8">
-                        {routes.map((route) => (
+                        {routes.map((route, index) => (
                             <span
-                                key={route}
+                                onClick={() => navigate(route.path)}
+                                key={index}
                                 className="relative text-[#3D4750] text-sm font-medium cursor-pointer 
                                 hover:text-[#3D4750] transition-colors duration-300
                                 after:content-[''] after:absolute after:left-0 after:-bottom-1
@@ -54,7 +57,7 @@ function Navbar() {
                                 after:transition-all after:duration-300 after:ease-in-out
                                 hover:after:w-full ml-2 hover:font-semiblod"
                             >
-                                {route}
+                                {route.name}
                             </span>
                         ))}
                     </div>
