@@ -139,7 +139,7 @@ export default function PhaseComparison() {
     // const sectionRef = useRef<HTMLElement>(null);
 
     return (
-        <section className="relative w-full overflow-hidden bg-white px-4 py-20 sm:px-8 sm:py-28 lg:px-25">
+        <section id="compare" className="relative w-full overflow-hidden bg-white px-4 py-20 sm:px-8 sm:py-28 lg:px-25">
             {/* <EyeVisionCamera sectionRef={sectionRef} /> */}
             <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#3B454E]/[0.07] blur-[100px]" />
             <div className="pointer-events-none absolute -right-32 bottom-10 h-80 w-80 rounded-full bg-[#3B454E]/[0.06] blur-[100px]" />
