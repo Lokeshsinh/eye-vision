@@ -608,7 +608,7 @@ function Implementation({
     return (
         <Reveal className="mt-12 border-l-2 border-[#3B454E] bg-[#F4F5F5] p-6 sm:p-8">
             <SectionLabel>Live implementation</SectionLabel>
-            <h3 className="text-3xl font-semibold tracking-tight text-[#30383D]">
+            <h3 className="font-['Orbitron'] text-3xl font-semibold tracking-tight text-[#30383D]">
                 {title}
             </h3>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-[#737D83]">
