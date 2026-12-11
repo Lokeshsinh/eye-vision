@@ -12,9 +12,6 @@ function Technology() {
                 <div className="relative w-full overflow-hidden bg-white px-6 py-30 md:px-10 lg:px-20">
 
                     <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
-
-                        {/* Left Side - Image */}
-                        {/* Right Side - Content */}
                         <motion.div
                             initial={{ opacity: 0, x: 100 }}
                             whileInView={{ opacity: 1, x: 0 }}

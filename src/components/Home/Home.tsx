@@ -8,7 +8,6 @@ import Founded from '../Founded/Founded';
 import EyeCapture from '../about/EyeCapture';
 import PhaseComparison from '../Comparison/PhaseComparison';
 import Responsible from '../Response/Responsible';
-// import EyeImage from '../about/EyeImage';
 
 
 function Home() {
@@ -20,7 +19,6 @@ function Home() {
             <WhyChoose />
             <Founded />
             <ProductAdvantages />
-            {/* <EyeImage /> */}
             <EyeCapture />
             <PhaseComparison />
             <Responsible />
