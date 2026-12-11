@@ -7,6 +7,7 @@ import Footer from './components/Footer/Footer'
 import Phase from './components/Phase/Phase'
 import ContactUs from './components/Contact/ContactUs'
 import IntroAnimation from './components/IntroAnimation'
+import MedicalCursor from './components/MedicalCursor'
 
 function App() {
 
@@ -14,6 +15,7 @@ function App() {
     <>
       <BrowserRouter>
         <IntroAnimation />
+        <MedicalCursor />
         <Navbar />
         <Routes>
           <Route path='/' element={<Home />} />

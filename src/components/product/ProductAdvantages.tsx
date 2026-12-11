@@ -2,8 +2,8 @@
 import {
     Quote,
 } from "lucide-react";
-import { useRef } from "react";
-import EyeVisionCamera from "./EyeVisionCamera";
+// import { useRef } from "react";
+// import EyeVisionCamera from "./EyeVisionCamera";
 import { motion } from "motion/react";
 const advantages = [
     {
@@ -44,14 +44,14 @@ const advantages = [
 ];
 
 export default function ProductAdvantages() {
-    const sectionRef = useRef<HTMLElement>(null);
+    // const sectionRef = useRef<HTMLElement>(null);
     return (
 
         <section
-            ref={sectionRef}
+           
             className="relative w-full overflow-hidden bg-white"
         >
-            <EyeVisionCamera sectionRef={sectionRef} />
+            {/* <EyeVisionCamera /> */}
 
             <div className="mx-auto w-full max-w-[1600px] px-4 py-16 sm:px-8 sm:py-20 lg:px-20 lg:py-28">
 
