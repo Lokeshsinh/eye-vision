@@ -1,6 +1,7 @@
 import ContactBanner from './ContactBanner';
 import ContactPage from './ContactPage';
 import ContactCamera from './ContactCamara';
+import ContactCta from '../cta/ContactCta';
 
 function ContactUs() {
     return (
@@ -8,6 +9,7 @@ function ContactUs() {
             <ContactBanner />
             <ContactCamera />
             <ContactPage />
+            <ContactCta />
         </>
     );
 }
