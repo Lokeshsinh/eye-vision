@@ -213,7 +213,7 @@ export default function Camera3D({ sectionRef }: Camera3DProps) {
         });
 
         // Initial position and size
-        device.scale.setScalar(0.22);
+        device.scale.setScalar(0.17);
         device.position.set(0, 1.5, 0);
 
         // Animation

@@ -46,12 +46,14 @@ const advantages = [
 export default function ProductAdvantages() {
     const sectionRef = useRef<HTMLElement>(null);
     return (
+
         <section
-            ref={sectionRef} className="relative w-full overflow-hidden bg-white">
-            <>
-                <EyeVisionCamera sectionRef={sectionRef} />
-            </>
-            <div className="mx-auto max-w-[1600px] px-5 py-15 sm:px-10 lg:px-20 lg:py-28">
+            ref={sectionRef}
+            className="relative w-full overflow-hidden bg-white"
+        >
+            <EyeVisionCamera sectionRef={sectionRef} />
+
+            <div className="mx-auto w-full max-w-[1600px] px-4 py-16 sm:px-8 sm:py-20 lg:px-20 lg:py-28">
 
                 {/* Heading Section */}
                 <motion.div
@@ -59,38 +61,40 @@ export default function ProductAdvantages() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                    className="mb-14 grid grid-cols-1 items-end gap-8 md:grid-cols-2 lg:mb-16">
-
+                    className="mb-10 grid grid-cols-1 items-end gap-6 sm:mb-14 md:grid-cols-2 lg:mb-16 lg:gap-8"
+                >
                     <div>
-                        <span className="mb-5 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3B454E]">
+                        <span className="mb-4 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#3B454E] sm:mb-5 sm:text-[11px]">
                             <span className="h-1.5 w-1.5 rounded-full bg-[#3B454E]" />
                             Key Product Advantages
                         </span>
 
-                        <h2 className="max-w-xl text-5xl font-['Orbitron'] font-semibold leading-[1.08] tracking-[-0.045em] text-[#3B454E] sm:text-5xl lg:text-[80px]">
+                        <h2 className="max-w-xl text-4xl font-['Orbitron'] font-semibold leading-[1.1] tracking-[-0.045em] text-[#3B454E] sm:text-5xl md:text-6xl lg:text-[80px]">
                             What you get
                             <span className="text-[#3B454E]">.</span>
                         </h2>
                     </div>
 
                     <div className="md:ml-auto md:max-w-[400px]">
-                        <p className="text-[1rem] leading-7 text-[#777D82]">
+                        <p className="text-sm leading-6 text-[#777D82] sm:text-base sm:leading-7">
                             Discover how intelligent visual monitoring transforms
                             everyday surveillance into a smarter, more connected
                             and efficient operation.
                         </p>
                     </div>
-
                 </motion.div>
 
                 {/* Advantages List */}
-                <div className="flex flex-col gap-3 px-4 relative overflow-hidden">
+                <div className="relative flex flex-col gap-3 overflow-hidden px-0 sm:px-2 lg:px-4">
+
                     {advantages.map((item, index) => (
-                        <motion.div initial={{
-                            opacity: 0,
-                            y: 70,
-                            scale: 0.97,
-                        }}
+                        <motion.div
+                            key={item.title}
+                            initial={{
+                                opacity: 0,
+                                y: 70,
+                                scale: 0.97,
+                            }}
                             whileInView={{
                                 opacity: 1,
                                 y: 0,
@@ -105,31 +109,30 @@ export default function ProductAdvantages() {
                                 delay: index * 0.15,
                                 ease: [0.22, 1, 0.36, 1],
                             }}
-                            key={item.title}
-                            className="group relative grid grid-cols-[65px_1fr_30px] items-start gap-4 border-b border-[#E8E9EA] border border-gray[20] rounded-[20px] via-[#FAFAFA] to-white px-5 py-7 transition-all duration-500 hover:bg-[#F1F2F2] hover:shadow-[0_8px_30px_rgba(0,0,0,0.045)] sm:grid-cols-[100px_1fr_40px] sm:px-8 sm:py-9 lg:px-10 lg:py-10"
+                            className="group relative grid grid-cols-[35px_minmax(0,1fr)] items-start gap-3 rounded-2xl border border-[#E8E9EA] bg-gradient-to-r from-[#FAFAFA] via-[#FAFAFA] to-white px-4 py-6 transition-all duration-500 hover:bg-[#F1F2F2] hover:shadow-[0_8px_30px_rgba(0,0,0,0.045)] sm:grid-cols-[65px_minmax(0,1fr)] sm:gap-4 sm:px-6 sm:py-8 lg:grid-cols-[80px_minmax(0,1fr)] lg:gap-5 lg:px-10 lg:py-10"
                         >
 
                             {/* Quote Icon */}
                             <div className="pt-1">
                                 <Quote
-                                    size={29}
+                                    size={24}
                                     strokeWidth={3}
-                                    className="rotate-180 fill-[#202426] text-[#202426] transition-transform duration-300 group-hover:scale-110"
+                                    className="rotate-180 fill-[#202426] text-[#202426] transition-transform duration-300 group-hover:scale-110 sm:h-7 sm:w-7 lg:h-[29px] lg:w-[29px]"
                                 />
                             </div>
 
                             {/* Content */}
-                            <div className="max-w-3xl">
-                                <h3 className="mb-3 text-lg font-semibold tracking-tight text-[#202426] transition-colors duration-300 group-hover:text-[#3B454E] text-[30px]">
+                            <div className="min-w-0 max-w-3xl">
+                                <h3 className="mb-2 text-xl font-semibold tracking-tight text-[#202426] transition-colors duration-300 group-hover:text-[#3B454E] sm:mb-3 sm:text-2xl lg:text-[30px]">
                                     {item.title}
                                 </h3>
 
-                                <p className="max-w-2xl text-sm leading-7 text-[#73797D] sm:text-[15px]">
+                                <p className="max-w-2xl text-sm leading-6 text-[#73797D] sm:text-[15px] sm:leading-7">
                                     {item.description}
                                 </p>
 
                                 {/* Brand Label */}
-                                <div className="mt-6 flex items-center gap-2 border-t border-[#E5E6E7] pt-4">
+                                <div className="mt-5 flex items-center gap-2 border-t border-[#E5E6E7] pt-4 sm:mt-6">
                                     <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#344A46]">
                                         <span className="h-2 w-2 rounded-full bg-[#344A46]" />
                                     </span>
@@ -144,8 +147,8 @@ export default function ProductAdvantages() {
                     ))}
 
                 </div>
-
             </div>
         </section>
+
     );
 }

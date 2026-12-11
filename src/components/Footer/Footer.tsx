@@ -173,13 +173,13 @@ const Footer: React.FC = () => {
             </div>
 
             {/* Back to Top */}
-            <a
+            {/* <a
                 href="#top"
                 aria-label="Back to top"
                 className="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-white text-[#3B454E] flex items-center justify-center shadow-lg hover:-translate-y-1 transition-transform duration-300"
             >
                 <MoveUp size={19} />
-            </a>
+            </a> */}
 
         </footer>
     );

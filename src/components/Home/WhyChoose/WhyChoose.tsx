@@ -11,6 +11,7 @@ import camera from '../../../assets/whychoose/camera.png'
 import whyChoose from '../../../assets/whychoose/whoChoose.jpg'
 import whyChoose1 from '../../../assets/whychoose/whyChoose1.jpg'
 import { motion } from 'motion/react'
+import robo from '../../../assets/whychoose/camera.png'
 
 type Industry = {
     id: number;
@@ -293,7 +294,7 @@ export default function WhyChoose() {
                     viewport={{ once: false }}
                     transition={{ duration: 1.2 }}
                     className="absolute left-1/2 top-1/2 z-0 w-full -translate-x-1/2 -translate-y-1/2 text-center">
-                    <h1 className="whitespace-nowrap text-[clamp(50px,17vw,120px)] font-['Orbitron'] font-medium leading-none tracking-[-8px] text-[#3B454E]">
+                    <h1 className="whitespace-nowrap text-[clamp(30px,10vw,120px)] font-['Orbitron'] font-medium leading-none tracking-[-0.04em] text-[#3B454E]">
                         WHERE EYEVISION FIT
                     </h1>
                 </motion.div>
@@ -303,92 +304,116 @@ export default function WhyChoose() {
 
             {/* ASYMMETRIC CARD LAYOUT */}
 
-            <div className="flex flex-col justify-center items-center mt-[40px] px-4 pb-10">
-                <div className="w-full max-w-[1400px] flex flex-col gap-5">
+
+            <div className="mt-10 flex w-full flex-col items-center px-4 pb-10 sm:px-6 lg:px-8">
+                <div className="flex w-full max-w-[1400px] flex-col gap-4 sm:gap-5">
+
+                    {/* Healthcare Hero */}
                     <motion.div
                         initial={{ opacity: 0, y: 100, scale: 0.95 }}
                         whileInView={{ opacity: 1, y: 0, scale: 1 }}
                         viewport={{ once: false, amount: 0.2 }}
                         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-                        className="relative w-full max-w-[1400px] h-[520px] overflow-hidden border border-gray-300 rounded-2xl shadow-gray-300">
-                        <div className="absolute left-10 top-5 z-20">
-                            <h2 className="text-[2rem] font-semibold tracking-tight text-[#24282D]">
+                        className="relative min-h-[540px] w-full overflow-hidden rounded-2xl border border-gray-300 shadow-md sm:min-h-[580px] lg:h-[520px] lg:min-h-0"
+                    >
+                        {/* Heading */}
+                        <div className="absolute left-5 top-5 z-20 sm:left-8 sm:top-7 lg:left-10">
+                            <h2 className="text-2xl font-semibold tracking-tight text-[#24282D] sm:text-3xl">
                                 Healthcare
                             </h2>
-                            <p className="mt-1 text-[14px] text-gray-400">
+                            <p className="mt-1 text-xs text-gray-400 sm:text-sm">
                                 Intelligent Vision. Advanced Technology.
                             </p>
                         </div>
-                        <div className="absolute inset-0 flex items-center justify-center">
-                            <h1 className="whitespace-nowrap text-[8rem] font-semibold leading-none tracking-[-0.07em] text-[#3B454E] font-['Orbitron'] font-semobold">
+
+                        {/* Background Title */}
+                        <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
+                            <h1 className="whitespace-nowrap font-['Orbitron'] text-[clamp(2.7rem,10vw,8rem)] font-semibold leading-none tracking-[-0.07em] text-[#3B454E]">
                                 HEALTHCARE
                             </h1>
                         </div>
-                        <div className="absolute bottom-0 left-1/2 z-10 flex -translate-x-1/2 justify-center">
+
+                        {/* Camera Image */}
+                        <div className="absolute inset-x-0 bottom-0 z-10 hidden justify-center min-[601px]:flex">
                             <img
                                 src={camera}
                                 alt="EyeVision Product"
-                                className="h-[490px] w-auto object-contain object-bottom"
+                                className="h-[340px] w-auto max-w-[90%] object-contain object-bottom sm:h-[420px] lg:h-[490px]"
                             />
                         </div>
-                        <div className="absolute bottom-10 left-10 z-20">
-                            <p className="text-[1.2rem] leading-tight text-black text-gray-500 w-[500px]">
-                                Staff attendance, visitor movement investigation, unknown-person detection and watchlist monitoring across hospital premises.
+
+                        {/* Mobile Camera Image */}
+                        <div className="absolute inset-0 z-10 flex items-center justify-center min-[601px]:hidden">
+                            <img
+                                src={robo}
+                                alt="EyeVision Mobile Product"
+                                className="h-[250px] w-auto max-w-[80%] object-contain"
+                            />
+                        </div>
+                        {/* Description */}
+                        <div className="absolute bottom-5 left-5 z-20 max-w-[90%] sm:bottom-7 sm:left-8 sm:max-w-[400px] lg:bottom-10 lg:left-10 lg:max-w-[500px]">
+                            <p className="text-sm leading-6 text-gray-600 sm:text-base sm:leading-7">
+                                Staff attendance, visitor movement investigation,
+                                unknown-person detection and watchlist monitoring
+                                across hospital premises.
                             </p>
                         </div>
                     </motion.div>
 
-                    <section className="w-full py-[5px]">
-                        <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
+                    {/* Industry Grid */}
+                    <section className="w-full py-1">
+                        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-12">
 
                             {/* Education */}
-
                             <motion.div
                                 initial={{ opacity: 0, x: -100 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: false, amount: 0.2 }}
-                                transition={{ duration: 0.9 }} className="group relative flex h-[250px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-7 text-white md:col-span-4 md:row-span-2 md:min-h-[420px] md:p-9
-                            ">
+                                transition={{ duration: 0.9 }}
+                                className="group relative flex min-h-[350px] flex-col justify-between overflow-hidden rounded-xl bg-[#064A9B] p-6 text-white sm:min-h-[400px] sm:p-7 lg:col-span-4 lg:row-span-2 lg:min-h-[420px] lg:p-9"
+                            >
                                 <img
                                     src={whyChoose}
                                     alt="Education"
                                     className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                                 />
+
                                 <div className="absolute inset-0 bg-black/70" />
+
                                 <div className="relative z-10">
                                     <p className="text-[10px] uppercase tracking-[0.2em] text-white/80">
                                         01 / Education
                                     </p>
-                                    <h3 className="mt-8 max-w-[280px] text-4xl font-light leading-tight tracking-tight md:text-5xl font-['Orbitron']">
+
+                                    <h3 className="mt-8 max-w-[280px] font-['Orbitron'] text-3xl font-light leading-tight tracking-tight sm:text-4xl lg:mt-8 lg:text-5xl">
                                         {industriess[0].title}
                                     </h3>
-
                                 </div>
-                                <p className="relative z-10 max-w-[350px] text-[1rem] leading-7 text-white/90">
+
+                                <p className="relative z-10 max-w-[350px] text-sm leading-7 text-white/90 sm:text-base">
                                     {industriess[0].description}
                                 </p>
-
                             </motion.div>
-
 
                             {/* Corporate */}
                             <motion.div
                                 initial={{ opacity: 0, y: 100 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: false, amount: 0.2 }}
-                                transition={{ duration: 1, delay: 0.15 }} className="flex h-[240px] flex-col justify-between rounded-xl p-7 md:col-span-3 md:row-span-2 md:min-h-[420px] md:p-8
-                            border border-gray-300">
+                                transition={{ duration: 1, delay: 0.15 }}
+                                className="flex min-h-[280px] flex-col justify-between rounded-xl border border-gray-300 p-6 sm:min-h-[350px] sm:p-7 lg:col-span-3 lg:row-span-2 lg:min-h-[420px] lg:p-8"
+                            >
                                 <div>
                                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
                                         02 / Corporate
                                     </p>
 
-                                    <h3 className="mt-8 text-3xl font-medium leading-tight tracking-tight text-[#151B20] md:text-4xl font-['Orbitron']">
+                                    <h3 className="mt-8 font-['Orbitron'] text-2xl font-medium leading-tight tracking-tight text-[#151B20] sm:text-3xl lg:text-4xl">
                                         {industriess[1].title}
                                     </h3>
                                 </div>
 
-                                <p className="max-w-[300px] text-[1rem] leading-7 text-[#697782]">
+                                <p className="max-w-[300px] text-sm leading-7 text-[#697782] sm:text-base">
                                     {industriess[1].description}
                                 </p>
                             </motion.div>
@@ -398,33 +423,32 @@ export default function WhyChoose() {
                                 initial={{ opacity: 0, x: 100 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: false, amount: 0.2 }}
-                                transition={{ duration: 1, delay: 0.2 }} className="flex min-h-[220px] flex-col justify-between rounded-xl p-7 md:col-span-5 md:min-h-[200px] md:p-8
-                             border border-gray-300">
+                                transition={{ duration: 1, delay: 0.2 }}
+                                className="flex min-h-[250px] flex-col justify-between rounded-xl border border-gray-300 p-6 sm:min-h-[280px] sm:p-7 lg:col-span-5 lg:min-h-[200px] lg:p-8"
+                            >
                                 <p className="text-[10px] uppercase tracking-[0.2em] text-[#697782]">
                                     03 / Industrial
                                 </p>
 
                                 <div>
-                                    <h3 className="mb-3 text-3xl font-medium tracking-tight text-[#151B20] md:text-4xl font-['Orbitron']">
+                                    <h3 className="mb-3 font-['Orbitron'] text-2xl font-medium tracking-tight text-[#151B20] sm:text-3xl lg:text-4xl">
                                         {industriess[2].title}
                                     </h3>
 
-                                    <p className="max-w-[430px] text-[1rem] leading-6 text-[#697782]">
+                                    <p className="max-w-[430px] text-sm leading-6 text-[#697782] sm:text-base">
                                         {industriess[2].description}
                                     </p>
                                 </div>
                             </motion.div>
 
                             {/* Commercial */}
-
                             <motion.div
                                 initial={{ opacity: 0, scale: 0.8 }}
                                 whileInView={{ opacity: 1, scale: 1 }}
                                 viewport={{ once: false, amount: 0.2 }}
-                                transition={{ duration: 1, delay: 0.25 }} className="group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-xl p-7 text-white md:col-span-5 md:min-h-[200px] md:p-8
-                            ">
-
-                                {/* Background Image */}
+                                transition={{ duration: 1, delay: 0.25 }}
+                                className="group relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-xl p-6 text-white sm:min-h-[300px] sm:p-7 lg:col-span-5 lg:min-h-[200px] lg:p-8"
+                            >
                                 <motion.img
                                     src={whyChoose1}
                                     initial={{ scale: 1.2 }}
@@ -434,27 +458,29 @@ export default function WhyChoose() {
                                     alt="Commercial Sites"
                                     className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                                 />
+
                                 <div className="absolute inset-0 bg-black/60" />
+
                                 <p className="relative z-10 text-[10px] uppercase tracking-[0.2em] text-white/70">
                                     04 / Commercial
                                 </p>
+
                                 <div className="relative z-10">
-                                    <h3 className="mb-3 text-3xl font-medium tracking-tight md:text-4xl font-['Orbitron']">
+                                    <h3 className="mb-3 font-['Orbitron'] text-2xl font-medium tracking-tight sm:text-3xl lg:text-4xl">
                                         {industriess[3].title}
                                     </h3>
 
-                                    <p className="max-w-[450px] text-[1rem] leading-6 text-white/80">
+                                    <p className="max-w-[450px] text-sm leading-6 text-white/80 sm:text-base">
                                         {industriess[3].description}
                                     </p>
                                 </div>
                             </motion.div>
 
-
                         </div>
                     </section>
-
                 </div>
             </div>
+
 
         </main>
     );

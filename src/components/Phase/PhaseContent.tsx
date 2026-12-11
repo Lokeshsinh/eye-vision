@@ -550,10 +550,10 @@ function FeatureList({ items }: { items: Phase["features"] }) {
                                     ↗
                                 </span>
                                 <div>
-                                    <h4 className="text-[14px] font-semibold text-[#343C41] transition-colors group-hover:text-[#68757D]">
+                                    <h4 className="text-[16px] font-semibold text-[#343C41] transition-colors group-hover:text-[#68757D]">
                                         {item.title}
                                     </h4>
-                                    <p className="mt-1 max-w-xl text-[13px] leading-6 text-[#858D92]">
+                                    <p className="mt-1 max-w-xl text-[14px] leading-6 text-[#858D92]">
                                         {item.description}
                                     </p>
                                 </div>
@@ -583,7 +583,7 @@ function Benefits({ items }: { items: string[] }) {
                         className="flex items-center gap-3 border-b border-[#E8E9EA] py-4"
                     >
                         <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#3B454E]" />
-                        <p className="text-[13px] leading-5 text-[#555F65]">
+                        <p className="text-[14px] leading-5 text-[#555F65]">
                             {item}
                         </p>
                     </div>
@@ -643,7 +643,7 @@ function ProcessList({
                         <span className="text-[11px] font-semibold text-[#9AA1A5]">
                             {String(index + 1).padStart(2, "0")}
                         </span>
-                        <p className="text-[13px] leading-7 text-[#626C72]">
+                        <p className="text-[14px] leading-7 text-[#626C72]">
                             {item}
                         </p>
                     </div>
@@ -667,7 +667,7 @@ function Applications({ items }: { items: string[] }) {
                 {items.map((item) => (
                     <div
                         key={item}
-                        className="border-b border-[#E7E9EA] py-4 text-[12px] leading-6 text-[#626C72]"
+                        className="border-b border-[#E7E9EA] py-4 text-[14px] leading-6 text-[#626C72]"
                     >
                         {item}
                     </div>
@@ -720,7 +720,7 @@ function PhaseContent() {
                         <Reveal>
                             <SectionLabel>Phase 01 / Smart Attendance</SectionLabel>
 
-                            <h2 className="max-w-xl font-['Orbitron'] text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
+                            <h2 className="max-w-xl text-[#3B454E] font-['Orbitron'] text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
                                 {phases[0].headline}
                             </h2>
 
@@ -774,7 +774,7 @@ function PhaseContent() {
                             <Reveal>
                                 <SectionLabel>Phase 02 / Retro Tracking</SectionLabel>
 
-                                <h2 className="max-w-xl font-['Orbitron'] text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
+                                <h2 className="max-w-xl font-['Orbitron'] text-[#3B454E] text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
                                     {phases[1].headline}
                                 </h2>
 
@@ -825,7 +825,7 @@ function PhaseContent() {
                         <Reveal>
                             <SectionLabel>Phase 03 / IntelTrace</SectionLabel>
 
-                            <h2 className="max-w-xl text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
+                            <h2 className="font-['Orbitron'] text-[#3B454E] max-w-xl text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[58px]">
                                 {phases[2].headline}
                             </h2>
 

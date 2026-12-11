@@ -130,13 +130,13 @@ function Navbar() {
 
                 {/* Desktop contact button */}
                 <button
-                    onClick={() => handleSectionClick("contact")}
+                    onClick={() => navigate("/contact")}
                     className="cursor-pointer group hidden items-center gap-3 rounded-full bg-[#3D4750] py-2 pl-2 pr-4 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#29333B] hover:shadow-lg lg:flex"
                 >
                     <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-white text-[#3D4750]">
                         <ArrowUpRight
                             size={18}
-                            className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                            className="transition-transform duration-300"
                         />
                     </span>
 
