@@ -8,6 +8,7 @@ import Founded from '../Founded/Founded';
 import EyeCapture from '../about/EyeCapture';
 import PhaseComparison from '../Comparison/PhaseComparison';
 import Responsible from '../Response/Responsible';
+import HomeCta from '../cta/HomeCta';
 
 
 function Home() {
@@ -22,6 +23,7 @@ function Home() {
             <EyeCapture />
             <PhaseComparison />
             <Responsible />
+            <HomeCta />
 
         </>
     );
