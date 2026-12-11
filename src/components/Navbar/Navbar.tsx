@@ -177,7 +177,7 @@ function Navbar() {
                         className="mx-auto mt-3 max-w-[1200px] overflow-hidden rounded-3xl border border-[#3D4750]/10 bg-white p-5 shadow-xl backdrop-blur-xl lg:hidden"
                     >
                         <div className="flex flex-col">
-                            {routes.map((route, index) => (
+                            {routes.map((route) => (
                                 <motion.button
                                     key={route.name}
                                     onClick={() =>
