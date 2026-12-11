@@ -598,25 +598,25 @@ function Benefits({ items }: { items: string[] }) {
 // LIVE IMPLEMENTATION
 // ------------------------------------
 
-function Implementation({
-    title,
-    description,
-}: {
-    title: string;
-    description: string;
-}) {
-    return (
-        <Reveal className="mt-12 border-l-2 border-[#3B454E] bg-[#F4F5F5] p-6 sm:p-8">
-            <SectionLabel>Live implementation</SectionLabel>
-            <h3 className="font-['Orbitron'] text-3xl font-semibold tracking-tight text-[#30383D]">
-                {title}
-            </h3>
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-[#737D83]">
-                {description}
-            </p>
-        </Reveal>
-    );
-}
+// function Implementation({
+//     title,
+//     description,
+// }: {
+//     title: string;
+//     description: string;
+// }) {
+//     return (
+//         <Reveal className="mt-12 border-l-2 border-[#3B454E] bg-[#F4F5F5] p-6 sm:p-8">
+//             <SectionLabel>Live implementation</SectionLabel>
+//             <h3 className="font-['Orbitron']text-3xl font-semibold tracking-tight text-[#30383D]">
+//                 {title}
+//             </h3>
+//             <p className="mt-3 max-w-2xl text-sm leading-7 text-[#737D83]">
+//                 {description}
+//             </p>
+//         </Reveal>
+//     );
+// }
 
 
 // ------------------------------------
@@ -735,10 +735,10 @@ function PhaseContent() {
 
                         <FeatureList items={phases[0].features} />
 
-                        <Implementation
+                        {/* <Implementation
                             title="IRCS Cancer Hospital"
                             description="EyeVision runs as a camera-based employee attendance solution integrated with the HRM system. It automates staff attendance monitoring and helps the HR department manage attendance through one centralized system."
-                        />
+                        /> */}
 
                         <Benefits items={phases[0].benefits} />
                     </div>
@@ -845,10 +845,10 @@ function PhaseContent() {
                             items={intelSteps}
                         />
 
-                        <Implementation
+                        {/* <Implementation
                             title="NMCH"
                             description="EyeVision identifies unknown individuals and sends alerts to management. The system supports institutional security by notifying management when someone who needs identification or verification is detected within the monitored premises. It shows how EyeVision extends CCTV beyond recording into identification and proactive monitoring."
-                        />
+                        /> */}
 
                         <Benefits items={phases[2].benefits} />
                     </div>
