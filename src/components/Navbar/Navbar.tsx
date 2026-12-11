@@ -85,7 +85,7 @@ function Navbar() {
                     transition={{
                         delay: 0.2,
                         duration: 0.4,
-                    }}>
+                    }} className="cursor-pointer">
                     <img
                         src={logo}
                         alt="EYEVISION"

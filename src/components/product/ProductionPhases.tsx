@@ -64,7 +64,7 @@ export default function ProductionPhases() {
 
 
     return (
-        <section className="w-full overflow-hidden py-20 lg:py-28">
+        <section className="w-full overflow-hidden">
 
             <div className="mx-auto grid w-full grid-cols-1 gap-12 px-6 lg:grid-cols-[0.75fr_2fr] lg:gap-12 lg:px-20 xl:px-20">
 
@@ -74,7 +74,7 @@ export default function ProductionPhases() {
                     <motion.h2
                         initial={{ x: -30, opacity: 0 }}
                         animate={{ x: 0, opacity: 1 }}
-                        transition={{ duration: 1.2 }} className="max-w-[500px] text-5xl font-medium leading-[1.08] tracking-[-2.5px] text-[#3B454E] md:text-6xl  font-['Orbitron']">
+                        transition={{ duration: 1.2 }} className="max-w-[500px] text-5xl font-medium leading-[1.08] tracking-[-2.5px] text-[#3B454E] md:text-6xl font-['Orbitron']">
                         From Idea
                         <br />
                         to Production

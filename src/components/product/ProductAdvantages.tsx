@@ -123,7 +123,7 @@ export default function ProductAdvantages() {
 
                             {/* Content */}
                             <div className="min-w-0 max-w-3xl">
-                                <h3 className="mb-2 text-xl font-semibold tracking-tight text-[#202426] transition-colors duration-300 group-hover:text-[#3B454E] sm:mb-3 sm:text-2xl lg:text-[30px]">
+                                <h3 className="font-['Orbitron'] tracking-[0.8rem] mb-2 text-xl font-semibold tracking-tight text-[#202426] transition-colors duration-300 group-hover:text-[#3B454E] sm:mb-3 sm:text-2xl lg:text-[30px]">
                                     {item.title}
                                 </h3>
 
