@@ -1,4 +1,7 @@
-import { motion} from "motion/react";
+import { motion } from "motion/react";
+import SmartAttendanceScene from "../animation/SmartAttendance";
+import RetroTrackingScene from "../animation/RetroTrackingScene";
+import IntelTraceScene from "../animation/IntelTraceScene";
 type Phase = {
     number: string;
     name: string;
@@ -277,99 +280,103 @@ function ProductVisual({ phase }: { phase: number }) {
             className="relative flex min-h-[390px] w-full items-center justify-center overflow-hidden p-5 sm:min-h-[480px] sm:p-10"
 
         >
-          
+
             {/* Background decoration */}
 
             <div className="pointer-events-none absolute right-0 top-0 h-56 w-56 rounded-full bg-white/70 blur-3xl" />
 
             {phase === 1 && (
-                <div className="relative z-10 w-full max-w-[440px] overflow-hidden border border-[#E6E8E9] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
+                <>
+                    {/* <div className="relative z-10 w-full max-w-[440px] overflow-hidden border border-[#E6E8E9] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
 
-                    <div className=" flex items-center justify-between border-b border-[#EBEDEF] px-5 py-4">
-                        <div>
-                            <p className="text-[11px] font-bold tracking-tight text-[#30383D]">
-                                EyeVision
-                            </p>
-                            <p className="mt-1 text-[9px] text-[#92999E]">
-                                Attendance management
-                            </p>
-                        </div>
-                        <span className="h-2 w-2 rounded-full bg-[#78B69A]" />
-                    </div>
-
-                    <div className="p-5">
-                        <div className="mb-5 flex items-center justify-between">
+                        <div className=" flex items-center justify-between border-b border-[#EBEDEF] px-5 py-4">
                             <div>
-                                <p className="text-[10px] text-[#92999E]">
-                                    Today's overview
+                                <p className="text-[11px] font-bold tracking-tight text-[#30383D]">
+                                    EyeVision
                                 </p>
-                                <h3 className="mt-1 text-xl font-semibold text-[#30383D]">
-                                    Workforce attendance
-                                </h3>
+                                <p className="mt-1 text-[9px] text-[#92999E]">
+                                    Attendance management
+                                </p>
                             </div>
-                            <span className="bg-[#F0F2F2] px-2 py-1 text-[9px] text-[#697278]">
-                                Today
-                            </span>
+                            <span className="h-2 w-2 rounded-full bg-[#78B69A]" />
                         </div>
 
-                        <div className="grid grid-cols-2 gap-3">
-                            {[
-                                ["Present", "248"],
-                                ["Absent", "12"],
-                            ].map(([label, value]) => (
-                                <div key={label} className="border border-[#E9EBEC] p-3">
-                                    <p className="text-[10px] text-[#899197]">{label}</p>
-                                    <p className="mt-2 text-2xl font-semibold text-[#343C41]">
-                                        {value}
+                        <div className="p-5">
+                            <div className="mb-5 flex items-center justify-between">
+                                <div>
+                                    <p className="text-[10px] text-[#92999E]">
+                                        Today's overview
                                     </p>
+                                    <h3 className="mt-1 text-xl font-semibold text-[#30383D]">
+                                        Workforce attendance
+                                    </h3>
                                 </div>
-                            ))}
-                        </div>
-
-                        <div className="mt-5">
-                            <div className="mb-3 flex justify-between">
-                                <p className="text-[11px] font-semibold text-[#343C41]">
-                                    Recent attendance
-                                </p>
-                                <p className="text-[9px] text-[#92999E]">View all</p>
+                                <span className="bg-[#F0F2F2] px-2 py-1 text-[9px] text-[#697278]">
+                                    Today
+                                </span>
                             </div>
 
-                            {[
-                                ["AR", "Employee 01", "09:02 AM"],
-                                ["SK", "Employee 02", "09:08 AM"],
-                                ["RK", "Employee 03", "09:14 AM"],
-                            ].map(([initials, name, time]) => (
-                                <div
-                                    key={name}
-                                    className="flex items-center justify-between border-t border-[#ECEEEF] py-3"
-                                >
-                                    <div className="flex items-center gap-3">
-                                        <div className="flex h-8 w-8 items-center justify-center bg-[#F0F2F2] text-[10px] font-semibold text-[#3B454E]">
-                                            {initials}
-                                        </div>
-                                        <p className="text-[10px] font-medium text-[#434B50]">
-                                            {name}
+                            <div className="grid grid-cols-2 gap-3">
+                                {[
+                                    ["Present", "248"],
+                                    ["Absent", "12"],
+                                ].map(([label, value]) => (
+                                    <div key={label} className="border border-[#E9EBEC] p-3">
+                                        <p className="text-[10px] text-[#899197]">{label}</p>
+                                        <p className="mt-2 text-2xl font-semibold text-[#343C41]">
+                                            {value}
                                         </p>
                                     </div>
-                                    <p className="text-[9px] text-[#92999E]">{time}</p>
-                                </div>
-                            ))}
-                        </div>
+                                ))}
+                            </div>
 
-                        <div className="mt-3 flex items-center justify-between bg-[#F2F3F3] p-3">
-                            <span className="text-[10px] font-medium text-[#4D565C]">
-                                HRM integration
-                            </span>
-                            <span className="text-[9px] font-semibold text-[#56866F]">
-                                Connected
-                            </span>
+                            <div className="mt-5">
+                                <div className="mb-3 flex justify-between">
+                                    <p className="text-[11px] font-semibold text-[#343C41]">
+                                        Recent attendance
+                                    </p>
+                                    <p className="text-[9px] text-[#92999E]">View all</p>
+                                </div>
+
+                                {[
+                                    ["AR", "Employee 01", "09:02 AM"],
+                                    ["SK", "Employee 02", "09:08 AM"],
+                                    ["RK", "Employee 03", "09:14 AM"],
+                                ].map(([initials, name, time]) => (
+                                    <div
+                                        key={name}
+                                        className="flex items-center justify-between border-t border-[#ECEEEF] py-3"
+                                    >
+                                        <div className="flex items-center gap-3">
+                                            <div className="flex h-8 w-8 items-center justify-center bg-[#F0F2F2] text-[10px] font-semibold text-[#3B454E]">
+                                                {initials}
+                                            </div>
+                                            <p className="text-[10px] font-medium text-[#434B50]">
+                                                {name}
+                                            </p>
+                                        </div>
+                                        <p className="text-[9px] text-[#92999E]">{time}</p>
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="mt-3 flex items-center justify-between bg-[#F2F3F3] p-3">
+                                <span className="text-[10px] font-medium text-[#4D565C]">
+                                    HRM integration
+                                </span>
+                                <span className="text-[9px] font-semibold text-[#56866F]">
+                                    Connected
+                                </span>
+                            </div>
                         </div>
-                    </div>
-                </div>
+                    </div> */}
+                    <SmartAttendanceScene />
+                </>
             )}
 
             {phase === 2 && (
-                <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
+                <>
+                {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
 
                     <div className="flex items-center justify-between border-b border-[#ECEEEF] px-5 py-4">
                         <div>
@@ -442,11 +449,14 @@ function ProductVisual({ phase }: { phase: number }) {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
+                <RetroTrackingScene/>
+                </>
             )}
 
             {phase === 3 && (
-                <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
+                <>
+                {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
 
                     <div className="flex items-center justify-between border-b border-[#ECEEEF] px-5 py-4">
                         <div>
@@ -525,7 +535,9 @@ function ProductVisual({ phase }: { phase: number }) {
                             </p>
                         </div>
                     </div>
-                </div>
+                </div> */}
+                <IntelTraceScene/>
+                </>
             )}
         </motion.div>
     );
