@@ -69,7 +69,7 @@ export default function Banner() {
     );
 
     const robotOpacity = useTransform(scrollY, [0, 500], [1, 0.5]);
-    const robotY = useTransform(scrollY, (value) =>
+    const robotY = useTransform(scrollY, () =>
         typeof window !== "undefined" && window.innerWidth <= 1020
             ? mobileRobotY.get()
             : desktopRobotY.get()
