@@ -58,7 +58,7 @@ export default function Banner() {
         <>
 
 
-            <section className="relative isolate flex min-h-[100vh] w-full flex-col justify-end bg-gradient-to-b from-[#697782] via-[#3D4750] to-[#151B20] overflow-hidden text-white">
+            <section id="platform" className="relative isolate flex min-h-[100vh] w-full flex-col justify-end bg-gradient-to-b from-[#697782] via-[#3D4750] to-[#151B20] overflow-hidden text-white">
 
                 <span
                     className="pointer-events-none absolute top-[13%] z-[-99999]
@@ -72,7 +72,7 @@ export default function Banner() {
 
                 <div className="flex w-full items-end justify-between px-10">
 
-                    {/* Text */}
+            
                     <motion.div className="max-w-[560px] pb-30"
                         initial={{ x: -80, opacity: 0 }}
                         whileInView={{ x: 0, opacity: 1 }}
@@ -91,7 +91,7 @@ export default function Banner() {
                         </h1>
                     </motion.div>
 
-                    {/* Robot */}
+        
                     <motion.div className="w-[370px] h-[610px] mr-19"
                         initial={{ y: 150, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
@@ -108,10 +108,9 @@ export default function Banner() {
                         />
                     </motion.div>
 
-                    {/* left */}
+
                     <div className="pb-30 max-w-[570px]">
-                        {/* <div className="py-2 px-4 border border-white">
-                        </div> */}
+        
 
                         <motion.div
                             key={count}
@@ -127,7 +126,6 @@ export default function Banner() {
                                         key={phase.id}
                                         className="group relative flex h-[200px] w-[350px] flex-col justify-between rounded-[22px] border border-white/20 bg-white/[0.03] p-5 text-left transition-all duration-500"
                                     >
-                                        {/* Top icons */}
                                         <div className="flex w-full items-center justify-between">
 
                                             <Icon
@@ -155,8 +153,6 @@ export default function Banner() {
                                             </div>
 
                                         </div>
-
-                                        {/* Bottom content */}
                                         <div className="flex items-start gap-2">
                                             <div className="flex items-center justify-start gap-5">
                                                 <motion.span

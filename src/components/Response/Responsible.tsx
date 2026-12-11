@@ -1,11 +1,9 @@
 
 import { motion } from "motion/react";
 import {
-    ShieldCheck,
     ScanEye,
     SlidersHorizontal,
     LockKeyhole,
-    ArrowDownRight,
 } from "lucide-react";
 
 const considerations = [
@@ -37,7 +35,7 @@ const considerations = [
 
 export default function Responsible() {
     return (
-        <section className="relative w-full overflow-hidden bg-white px-5 sm:px-8 sm:py-28 lg:px-25">
+        <section id="responsible-use" className="relative w-full overflow-hidden bg-white px-5 sm:px-8 sm:py-28 lg:px-25">
             <div className="relative z-10">
                 <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-end">
                     <motion.div

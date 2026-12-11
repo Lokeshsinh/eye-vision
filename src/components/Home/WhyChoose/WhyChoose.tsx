@@ -280,7 +280,7 @@ function Camera3D() {
 
 export default function WhyChoose() {
     return (
-        <main className="mx-auto w-full max-w-[1600px] overflow-hidden p-2">
+        <main id="industries" className="mx-auto w-full max-w-[1600px] overflow-hidden p-2">
             <motion.section
                 initial={{ opacity: 0, y: 60 }}
                 whileInView={{ opacity: 1, y: 0 }}
