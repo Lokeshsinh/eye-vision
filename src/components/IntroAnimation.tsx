@@ -30,7 +30,7 @@ export default function IntroAnimation() {
           opacity: [0, 1, 1, 0],
         }}
         transition={{
-          duration: 3,
+          duration: 5,
           times: [0, 0.3, 0.7, 1],
           ease: "easeInOut",
         }}
