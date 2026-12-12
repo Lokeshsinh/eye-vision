@@ -650,7 +650,7 @@ function ProcessList({
                 {items.map((item, index) => (
                     <div
                         key={item}
-                        className="flex gap-5 border-b border-[#E6E8E9] py-5"
+                        className="flex justify-start items-center gap-5 border-b border-[#E6E8E9] py-5"
                     >
                         <span className="text-[11px] font-semibold text-[#9AA1A5]">
                             {String(index + 1).padStart(2, "0")}
