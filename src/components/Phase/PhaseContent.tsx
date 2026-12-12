@@ -1,7 +1,11 @@
 import { motion } from "motion/react";
-import SmartAttendanceScene from "../animation/SmartAttendance";
-import RetroTrackingScene from "../animation/RetroTrackingScene";
-import IntelTraceScene from "../animation/IntelTraceScene";
+// import SmartAttendanceScene from "../animation/SmartAttendance";
+// import RetroTrackingScene from "../animation/RetroTrackingScene";
+// import IntelTraceScene from "../animation/IntelTraceScene";
+import video1 from '../../assets/phase/video1.mp4'
+import video2 from '../../assets/phase/video2.mp4'
+import video3 from '../../assets/phase/video3.mp4'
+import RepeatVideo from "./RepeatVideo";
 type Phase = {
     number: string;
     name: string;
@@ -264,11 +268,6 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
     );
 }
 
-
-// ------------------------------------
-// PRODUCT VISUALS
-// ------------------------------------
-
 function ProductVisual({ phase }: { phase: number }) {
 
     return (
@@ -370,13 +369,14 @@ function ProductVisual({ phase }: { phase: number }) {
                             </div>
                         </div>
                     </div> */}
-                    <SmartAttendanceScene />
+                    {/* <SmartAttendanceScene /> */}
+                    <RepeatVideo src={video1} />
                 </>
             )}
 
             {phase === 2 && (
                 <>
-                {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
+                    {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
 
                     <div className="flex items-center justify-between border-b border-[#ECEEEF] px-5 py-4">
                         <div>
@@ -450,13 +450,14 @@ function ProductVisual({ phase }: { phase: number }) {
                         </div>
                     </div>
                 </div> */}
-                <RetroTrackingScene/>
+                    {/* <RetroTrackingScene /> */}
+                    <RepeatVideo src={video2} />
                 </>
             )}
 
             {phase === 3 && (
                 <>
-                {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
+                    {/* <div className="relative z-10 w-full max-w-[440px] border border-[#E5E7E8] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.07)]">
 
                     <div className="flex items-center justify-between border-b border-[#ECEEEF] px-5 py-4">
                         <div>
@@ -536,7 +537,9 @@ function ProductVisual({ phase }: { phase: number }) {
                         </div>
                     </div>
                 </div> */}
-                <IntelTraceScene/>
+                    {/* <IntelTraceScene /> */}
+                    <RepeatVideo src={video3} />
+
                 </>
             )}
         </motion.div>

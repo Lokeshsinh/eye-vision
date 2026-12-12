@@ -6,7 +6,8 @@ import {
     ShieldCheck,
     Activity,
 } from "lucide-react";
-import EyeCta from "../animation/EyeCta";
+import EyeCta from "../product/EyeCta";
+
 
 const phases = [
     {
