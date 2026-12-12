@@ -146,6 +146,20 @@ export default function MedicalCursor() {
         capsuleGroup.rotation.set(0.3, 0.35, 0.3);
 
         // Mouse tracking
+        // const mouse = {
+        //     x: window.innerWidth / 2,
+        //     y: window.innerHeight / 2,
+        // };
+        // Mouse tracking
+
+        // const target = { ...mouse };
+
+        // const handleMouseMove = (event: MouseEvent) => {
+        //     mouse.x = event.clientX;
+        //     mouse.y = event.clientY;
+        // };
+
+        // Mouse tracking
         const mouse = {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2,
@@ -156,6 +170,26 @@ export default function MedicalCursor() {
         const handleMouseMove = (event: MouseEvent) => {
             mouse.x = event.clientX;
             mouse.y = event.clientY;
+
+            const element = event.target as HTMLElement;
+
+            // Detect text and interactive elements
+            const isText = element.closest(`
+        p, h1, h2, h3, h4, h5, h6,
+        span, label, li, a, button, main,
+        input, textarea, select,
+        [contenteditable="true"],
+        .cursor-text,
+        [data-normal-cursor]
+    `);
+
+            if (isText) {
+                container.style.opacity = "0";
+                document.body.style.cursor = "auto";
+            } else {
+                container.style.opacity = "1";
+                document.body.style.cursor = "none";
+            }
         };
 
         window.addEventListener("mousemove", handleMouseMove);
@@ -190,6 +224,9 @@ export default function MedicalCursor() {
 
         animate();
 
+
+
+
         // Cleanup
         return () => {
             cancelAnimationFrame(animationId);
@@ -219,12 +256,14 @@ export default function MedicalCursor() {
                 container.removeChild(renderer.domElement);
             }
         };
+
+
     }, []);
 
     return (
         <div
             ref={mountRef}
-            className="pointer-events-none fixed left-0 top-0 z-[99999] hidden h-[160px] w-[160px] md:block"
+            className="pointer-events-none fixed left-0 top-0 z-[99999] hidden h-[160px] w-[160px] opacity-100 transition-opacity duration-200 md:block"
         />
     );
 }

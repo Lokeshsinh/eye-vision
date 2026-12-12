@@ -99,7 +99,7 @@ export default function Responsible() {
                                         duration: 0.7,
                                         delay: index * 0.12,
                                     }}
-                                    className="group relative border-t border-[#3B454E]/20 py-8 first:border-t-0 first:pt-0 last:border-b last:border-[#3B454E]/20"
+                                    className="group relative cursor-pointer border-t border-[#3B454E]/20 py-8 first:border-t-0 first:pt-0 last:border-b last:border-[#3B454E]/20"
                                 >
                                     <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-7">
 

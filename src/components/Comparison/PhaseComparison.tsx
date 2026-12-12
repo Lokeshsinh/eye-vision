@@ -179,7 +179,7 @@ export default function PhaseComparison() {
                                 delay: index * 0.15,
                             }}
                             whileHover={{ y: -7 }}
-                            className="group relative flex min-h-[230px] flex-col overflow-hidden rounded-2xl border border-[#3B454E]/20 bg-white p-6 shadow-[0_8px_30px_rgba(59,69,78,0.05)] transition-all duration-500 hover:border-[#3B454E] hover:bg-[#3B454E]"
+                            className="group relative cursor-pointer flex min-h-[230px] flex-col overflow-hidden rounded-2xl border border-[#3B454E]/20 bg-white p-6 shadow-[0_8px_30px_rgba(59,69,78,0.05)] transition-all duration-500 hover:border-[#3B454E] hover:bg-[#3B454E]"
                         >
                             {/* Glow */}
 
@@ -286,7 +286,7 @@ export default function PhaseComparison() {
                                 const Icon = feature.icon;
 
                                 return (
-                                    <motion.div
+                                    <motion.main
                                         key={feature.title}
                                         initial={{ opacity: 0, x: -25 }}
                                         whileInView={{ opacity: 1, x: 0 }}
@@ -295,7 +295,7 @@ export default function PhaseComparison() {
                                             duration: 0.5,
                                             delay: (index % 5) * 0.07,
                                         }}
-                                        className="group grid grid-cols-[1.35fr_1fr_1fr_1fr] border-b border-[#3B454E]/10 transition-colors duration-300 last:border-b-0 hover:bg-[#3B454E]/[0.06]"
+                                        className="group grid grid-cols-[1.35fr_1fr_1fr_1fr] cursor-pointer border-b border-[#3B454E]/10 transition-colors duration-300 last:border-b-0 hover:bg-[#3B454E]/[0.06]"
                                     >
 
                                         {/* Feature name */}
@@ -323,7 +323,7 @@ export default function PhaseComparison() {
                                             </div>
                                         ))}
 
-                                    </motion.div>
+                                    </motion.main>
                                 );
                             })}
 

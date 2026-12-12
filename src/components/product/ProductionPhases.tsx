@@ -127,7 +127,7 @@ export default function ProductionPhases() {
                                         ease: [0.22, 1, 0.36, 1],
                                     }}
                                     key={phase.id}
-                                    className="group relative flex w-[400px] min-w-[500px] min-h-[460px] snap-start flex-col overflow-hidden rounded-[28px] border border-gray-100 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(59,69,78,0.12)]"
+                                    className="group relative cursor-pointer flex w-[400px] min-w-[500px] min-h-[460px] snap-start flex-col overflow-hidden rounded-[28px] border border-gray-100 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(59,69,78,0.12)]"
                                 >
 
                                     {/* ICON */}

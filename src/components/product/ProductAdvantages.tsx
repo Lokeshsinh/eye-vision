@@ -109,7 +109,7 @@ export default function ProductAdvantages() {
                                 delay: index * 0.15,
                                 ease: [0.22, 1, 0.36, 1],
                             }}
-                            className="group relative grid grid-cols-[35px_minmax(0,1fr)] items-start gap-3 rounded-2xl border border-[#E8E9EA] bg-gradient-to-r from-[#FAFAFA] via-[#FAFAFA] to-white px-4 py-6 transition-all duration-500 hover:bg-[#F1F2F2] hover:shadow-[0_8px_30px_rgba(0,0,0,0.045)] sm:grid-cols-[65px_minmax(0,1fr)] sm:gap-4 sm:px-6 sm:py-8 lg:grid-cols-[80px_minmax(0,1fr)] lg:gap-5 lg:px-10 lg:py-10"
+                            className="group cursor-pointer relative grid grid-cols-[35px_minmax(0,1fr)] items-start gap-3 rounded-2xl border border-[#E8E9EA] bg-gradient-to-r from-[#FAFAFA] via-[#FAFAFA] to-white px-4 py-6 transition-all duration-500 hover:bg-[#F1F2F2] hover:shadow-[0_8px_30px_rgba(0,0,0,0.045)] sm:grid-cols-[65px_minmax(0,1fr)] sm:gap-4 sm:px-6 sm:py-8 lg:grid-cols-[80px_minmax(0,1fr)] lg:gap-5 lg:px-10 lg:py-10"
                         >
 
                             {/* Quote Icon */}
