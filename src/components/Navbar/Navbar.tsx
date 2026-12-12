@@ -198,7 +198,7 @@ function Navbar() {
                         </div>
 
                         <button
-                            onClick={() => handleSectionClick("contact")}
+                            onClick={() => navigate("/contact")}
                             className="group mt-5 flex w-full items-center justify-center gap-3 rounded-full bg-[#3D4750] px-5 py-3 text-white transition-all duration-300 hover:bg-[#29333B]"
                         >
                             Contact Us
