@@ -231,19 +231,43 @@ export default function Banner() {
                             Beyond traditional surveillance.
                         </p>
 
-                        <h1 className="text-5xl font-light leading-[0.98] tracking-[-0.055em] md:text-5xl lg:text-[5.6rem]
-                        max-[1400px]:text-[3rem] max-[1200px]:text-[2rem] max-[1100px]:text-[1.5rem] max-[1020px]:text-5xl max-[640px]:text-4xl max-[375px]:text-3xl">
+                        {/* <h1 className="text-5xl font-light leading-[0.98] tracking-[-0.055em] md:text-5xl lg:text-[5.6rem]
+                        max-[1400px]:text-[3rem] max-[1245px]:text-[3rem] max-[1200px]:text-[2rem] max-[1100px]:text-[1.5rem] max-[1020px]:text-5xl max-[640px]:text-4xl max-[375px]:text-3xl">
                             Intelligence
                             <br />
                             that sees
                             <br />
                             <span className="font-semibold ">beyond vision.</span>
+                        </h1> */}
+                        <h1
+                            className="
+                            text-4xl
+                           font-light
+                           leading-[0.98]
+                           tracking-[-0.055em]
+                           min-[1401px]:text-[5.6rem]
+                           max-[1400px]:text-[4rem]
+                           max-[1245px]:text-[3.5rem]
+                           max-[1200px]:text-[2.5rem]
+                           max-[1100px]:text-[2rem]
+                           max-[1020px]:text-5xl
+                           max-[640px]:text-4xl
+                           max-[375px]:text-3xl
+    "
+                        >
+                            Intelligence
+                            <br />
+                            that sees
+                            <br />
+                            <span className="font-semibold">
+                                beyond vision.
+                            </span>
                         </h1>
                     </motion.div>
 
                     {/* ROBOT IMAGE */}
                     <motion.div className="w-[370px] h-[610px] mr-19
-                   max-[1400px]:w-[350px] max-[1400px]:h-[410px] max-[1020px]:order-2 max-[1020px]:mr-0 max-[1020px]:w-[400px] max-[1020px]:h-[600px] max-[1020px]:h-[420px]
+                   max-[1400px]:w-[310px] max-[1400px]:h-[430px] max-[1020px]:order-2 max-[1020px]:mr-0 max-[1020px]:w-[400px] max-[1020px]:h-[600px] max-[1020px]:h-[420px]
             max-[640px]:w-[260px] max-[660px]:h-[370px]
             max-[375px]:w-[250px] max-[375px]:h-[380px]"
                         initial={{ y: 150, opacity: 0 }}
@@ -265,7 +289,7 @@ export default function Banner() {
 
                     {/* PHASE CARD */}
                     <div className="pb-30 max-w-[570px]
-           max-[1400px]:w-[400px] max-[1100px]:w-[300px] max-[1020px]:order-1 max-[1020px]:w-full max-[1020px]:max-w-[700px] max-[1020px]:pb-0">
+           max-[1400px]:w-[300px] max-[1100px]:w-[300px] max-[1020px]:order-1 max-[1020px]:w-full max-[1020px]:max-w-[700px] max-[1020px]:pb-0">
 
                         <motion.div
                             key={count}
